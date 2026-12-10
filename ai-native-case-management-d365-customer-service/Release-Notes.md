@@ -17,6 +17,44 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are updated Dynamics 365 Customer Service routing and Copilot settings steps, a new Service agent surface, and optional extensions for newer agent features.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated the unified routing step in Challenge 1 to Routing > Manage > **Manage unified routing**, and reworded the Hit-all note to match documented behavior.
+- Added the Power Platform admin center step to enable **AI-powered Copilot features** for Customer Service, with an Opt in step on the Copilot settings page. Copilot immersive is labelled preview.
+- Updated Challenge 3 knowledge steps: **AI-assisted knowledge authoring** is labelled preview, Case is confirmed as listed by default, and the Customer Knowledge Management Agent link now points to the new experience set-up page.
+- Updated Challenge 4 to use the Copilot pane and the **Service agent** in the Copilot header, and mentioned historical analytics with enriched data.
+- Added optional extensions: intent-driven routing (preview), **Case Management Agent** simulation, the **Customer Knowledge Management Agent** (announced), custom instructions on the Customer Support agent, and a **Copilot Cowork** extension "The Director Asks Copilot".
+- Added a note on **Agent 365 Cost Management** as a "cost of AI" row, and reworded the closing licensing note so it names the optional extensions that need pay-as-you-go.
+- Replaced "agent experience profile" with "agent desktop" in the overview, and fixed wording and step cross-references (rule status wording and "Repeat steps 2-6").
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-08-27</summary>
 
 ## Release Date: 2026-08-27

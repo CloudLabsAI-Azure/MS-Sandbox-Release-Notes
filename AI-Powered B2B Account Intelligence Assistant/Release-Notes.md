@@ -17,6 +17,46 @@ This page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the rename of Azure AI Search to **Foundry IQ (Azure AI Search)**, updated vectorization and authentication steps in Challenge 3, and new optional extensions. Both the step-by-step and high-level versions were updated.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Renamed **Azure AI Search** to **Foundry IQ (Azure AI Search)** on first mention per page, and **Foundry IQ** after that, across the overview, Getting Started and all challenges. The Challenge 3 title, objectives, steps and success criteria were updated to match.
+- Reworked Challenge 3: the vectorization kind is now **Microsoft Foundry**, authentication uses **System assigned identity**, and a new step enables the search service managed identity and assigns **Foundry Project Manager** on the Foundry resource. The high-level version also assigns **Storage Blob Data Reader** on the storage account. An API key remains as a fallback note.
+- Changed the Challenge 3 region guidance to pick a region that supports agentic retrieval, with the region support link.
+- Reworked Challenge 4: replaced **Chat Playground** with the **Model playground**, aligned **Save as agent** with the portal wording, and explained the difference between classic search (index) and agentic retrieval (knowledge base). Success criteria now read "Foundry IQ knowledge base connected to the agent", and the agent instructions tell it to use the knowledge base and cite sources.
+- Added optional steps in Challenge 4 for **Web search** (Web IQ) and a multi-turn evaluation, plus a note that playground evaluations are billed by default. The step-by-step version also selects the **gpt-5.6-terra** deployment as the knowledge base model and suggests comparing low and medium retrieval reasoning effort.
+- Added optional notes labelled preview for knowledge graphs and **Microsoft-Retriever-1** (Challenge 4), the built-in **Foundry IQ** resource (Challenge 3), and **Salesforce in Copilot** with Data 360 federation (Challenge 5, high-level version). Added a note on the **Serverless** tier in Challenge 3.
+- Added a **Microsoft IQ** paragraph and a short "Build or buy" note on the **Dynamics 365 Sales** plugin in the overview.
+- Updated resource links to the current Microsoft Foundry playgrounds, **What is Microsoft Foundry** and **What is Foundry IQ** pages, and replaced a broken RAG link in the step-by-step version.
+- Fixed informal and broken sentences, renamed the final Azure portal bullet in Getting Started, and renamed the Foundry IQ entry in the Challenge 5 environment list.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-11</summary>
 
 ## Release Date: 2026-09-11

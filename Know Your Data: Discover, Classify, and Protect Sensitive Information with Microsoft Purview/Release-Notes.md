@@ -17,6 +17,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. All three versions (learner-built, standard and SMB) were updated. The main themes are the renamed **Microsoft Purview portal** and Data explorer labels, new Copilot DLP and default policy behavior, and updated Security Copilot availability.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Renamed portal labels and navigation paths to match the current **Microsoft Purview portal**, including **Data Explorer** (formerly Content explorer), the **Data Explorer List viewer** and **Data Explorer Content viewer** role groups, and the Information protection > Policies > Auto-labeling policies path.
+- Updated the **Security Copilot** wording to say it is included for eligible **Microsoft 365 E5 and E7** tenants (phased rollout), may be auto-provisioned, and is not required for graded tasks. Added a Getting Started check that it is available.
+- Updated the Challenge 2 labeling steps: scope settings for Files and Emails, encryption settings (user access expiry and offline access), the note that auto-labelled documents get encryption but not the watermark, and simulation timing of up to 12 hours.
+- Updated the Challenge 3 DLP steps: "Notify users with policy tips", the endpoint DLP activities (**Paste to supported browsers**, **Upload to a restricted cloud service domain**, **Generative AI websites** group), simulation mode, and **Edge for Business** inline DLP as an alternative path.
+- Added the **Microsoft Copilot, Copilot Chat, and Copilot Cowork** DLP location with an optional step to block Highly Confidential items, with sensitive information type prompt blocking noted as rolling out or preview.
+- Updated Challenge 4 for the unified alert queue (**Alerts (preview)**), the **Risky AI usage** and **Risky Agents (preview)** templates, the HR connector start on the Data connectors page, and **Summarize with Copilot**. Added optional notes on the insider risk triage agent (preview).
+- Added optional extensions: **DSPM** posture review, **Data Security Posture Agent** (preview), adaptive scopes (GA), default library labels (preview) and unified classification management (preview). Planned January 2027 items (enhanced SIT types, DLP for local agents) are described as announced only.
+- Added timing guidance (Content explorer counts can take up to seven days, and 14 days for SharePoint files) and fixed wording issues such as "Task 1" to "Step 1", consistent SSN type naming and a consistent success criterion.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-08-11</summary>
 
 ## Release Date: 2026-08-11

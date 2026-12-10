@@ -17,6 +17,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content in both versions to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the standard harness versus the **Microsoft Copilot harness** in Copilot Studio, renamed Teams channel labels, and new optional evaluation and skills tasks.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Added a first step in Challenge 1 to select **Other ways to build** (or open the classic experience), and stated that the lab uses the standard harness, where Topics and **Generative answers** nodes are available. Added a "Which Copilot Studio Harness?" section to the overview.
+- Renamed the channel in Challenge 5 to the **Microsoft 365 and Microsoft Teams** tile, with updated option names, and noted that Teams supports personal chats only.
+- Added an optional **Evaluation** test set task in Challenge 3, and an optional **Evaluate** tab task with Capability use and Classification (preview) in the other version.
+- Updated Challenge 1 in the other version to clear or remove **Work IQ** workloads the agent does not need, with a new success criterion.
+- Added optional skills tasks (generate a skill with AI, reuse and share skills with **Browse skills** preview) and an optional memory task, with a warning not to store candidate personal data.
+- Added preview notes for dedicated **agent accounts**, **Work IQ** human approval, the request information action and workflow tools, and a **Copilot Credits** note for the **Microsoft Copilot** harness.
+- Updated Challenge 3 with off settings for **Web search** and general knowledge in each Generative answers node, and named the question variables.
+- Renamed the response variable in Challenge 4 to **ShortlistReport**, added a hint for the Compose expression, and fixed the Challenge 3 footer, live interview wording, typos, and dead links.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-03-30</summary>
   
 ## Release Date: 2026-03-30

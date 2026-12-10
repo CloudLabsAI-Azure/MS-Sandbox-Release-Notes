@@ -17,6 +17,44 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the rename to **Microsoft Copilot**, the shift from App Skills toward Chat and the Sales agent, and new optional steps for **Work IQ**, plugins and JSON output.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Renamed **Microsoft 365 Copilot** to **Microsoft Copilot** in the overview and Challenge 3, including the **Microsoft Copilot (Chat)** row, the technologies table and objectives.
+- Added short notes in the overview and Challenges 1, 3 and 4 that **Microsoft Copilot** is gradually replacing App Skills, with the Chat or Sales agent route next to the App Skills tasks. Added a hint that the summary field set drives App Skills only and the Sales agent summary is set in Sales agent settings.
+- Updated the Challenge 3 note for a missing Chat with the tenant setting **Dataverse data available in Microsoft Copilot**, Dataverse Search set to Default or On, and **Work IQ** enabled for the environment.
+- Corrected the predictive opportunity scoring steps in Challenge 3: train the model, check **View details** > **Performance**, then **Publish**. The "Not ready to Publish" status is explained as expected with thin data.
+- Added **Business Applications in Work IQ** explanations in the overview and Challenge 3, plus a cross-record Chat prompt and an optional step for the **Dynamics 365 Sales** plugin deal insights.
+- Added an optional step in Challenge 4 for the **Stage advance readiness** and **Post-meeting follow-up** skills, an optional Sales agent step in Chat (preview), and prompt builder **JSON output** steps with a hint for "A JSON could not be generated".
+- Reworded leftover "autonomous agent" text to Copilot, described the environment as having no open deals with about 90 closed opportunities seeded by the lab build, aligned the Challenge 2 title with the overview, and removed "Happy Hacking!".
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-08-21</summary>
 
 ## Release Date: 2026-08-21

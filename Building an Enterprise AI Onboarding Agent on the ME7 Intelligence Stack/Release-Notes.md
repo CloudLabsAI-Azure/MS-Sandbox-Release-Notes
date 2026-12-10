@@ -17,6 +17,46 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. Both the Microsoft 365 E7 developer track version and the ME7 AI onboarding version were updated. The main themes are the move to **Microsoft Foundry** and **Foundry IQ** knowledge, the **Work IQ** tool, the **Microsoft Copilot harness** with skills, and Agent 365 governance in the Microsoft 365 admin center.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Replaced "Azure AI Foundry" with **Microsoft Foundry** across the guide, and described the new Foundry portal and the Foundry project (not hub based).
+- Rebuilt the knowledge steps in Challenge 2 around **Foundry IQ**: an indexed **SharePoint** knowledge source (GA), the knowledge base `onboarding-kb`, a retrieve call, and the expected source document in `references` (with `rerankerScore` as a guide) in place of fixed confidence thresholds. Chunk size and overlap tasks were replaced by content extraction mode settings.
+- Made the **Work IQ** tool the main path for manager and colleague lookups in Challenge 3. The **Microsoft Graph** code is now an optional stretch, using the manager's `directReports` call or `POST /search/query`, with a note that the People API is in maintenance mode.
+- Rebuilt the agent in Challenge 4 on the **Microsoft Copilot harness**. The four topics became agent instructions plus four skills, the **Foundry IQ** tool connects the knowledge base, and the 10-turn test is checked with the activity trace. Added a "Which harness and why?" section to Challenge 1.
+- Replaced the Agent 365 portal steps with the Microsoft 365 admin center and the agent registry. The agent now gets its Agent ID automatically, with the sponsor checked in Entra, tool scopes reviewed, and invoke-agent and execute-tool records and management insights reviewed. The a365 CLI setup, the runtime app registration and the OpenTelemetry endpoint steps were removed.
+- Updated the Teams publishing steps (Publish, Channels, Add channel, Availability) and replaced localtunnel with **Dev Tunnels** in the ME7 AI onboarding version.
+- Added optional notes: **Dynamic Agent Risk** (preview), **Agent 365 Cost Management** (preview), environment telemetry (preview), per-project Foundry IQ resource (preview), knowledge graph and **Microsoft-Retriever-1** comparison (preview), and a **Copilot Managed Runtime** local authoring stretch (announced).
+- Reframed the overview and Getting Started around **Microsoft IQ** (Work IQ plus Foundry IQ) governed by Agent 365, with a Copilot Credits billing note. Getting Started no longer needs .NET 8, uses Node 22+ or Python, and uploads documents once to SharePoint.
+- Fixed wording and consistency issues: four layers instead of three, "2 or fewer" fallbacks, three Microsoft Graph API calls, the agent created in Challenge 3, and updated Additional Resources links.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-08-10</summary>
 
 ## Release Date: 2026-08-10

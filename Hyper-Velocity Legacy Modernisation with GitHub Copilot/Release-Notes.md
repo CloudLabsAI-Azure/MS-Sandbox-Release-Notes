@@ -17,6 +17,43 @@ This page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the move to the GitHub Copilot harness in VS Code, the current MCP configuration, and the latest Copilot chat and code review features.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Added a "Verify GitHub Copilot" section to Getting Started and the overview, covering sign-in, the Session Target and the Ask, Agent and Plan modes in the agents dropdown.
+- Updated the MCP setup in Challenge 4. The config now lives in a workspace-root `.mcp.json` with `mcpServers`, **docsServer** and `"tools": ["*"]`. Server and tool steps now use **Chat: Open Customizations**, with the old path kept as a fallback.
+- Replaced the `@codebase` prompts with `#file:inventory.py` prompts and added a note on `#file` and `#codebase`.
+- Updated Challenge 5 to use the blank description plus **Copilot actions > Summary** for the pull request, with Copilot Chat as the fallback and a new "What I Learned" section.
+- Added optional notes and stretch tasks: **MAI Code 2**, a **Plan** step with Start Implementation, path-specific `tests.instructions.md`, **Copilot Evals** (preview), a code review request (preview), `/security-review`, and a custom agent stretch.
+- Fixed the docs location in the MCP server folder and updated the GitHub MCP link.
+
+## Validations
+
+No changes to the validations in this update.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-10-01</summary>
   
 ## Release Date: 2026-10-01

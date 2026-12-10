@@ -17,6 +17,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content in both versions to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the rename of Azure AI Search to Foundry IQ, new server-side tracing in the Foundry portal, the Web Search tool replacing the Bing-based flow, and notes about the upcoming Phi-4-reasoning retirement.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Renamed Azure AI Search to **Foundry IQ (Azure AI Search)** in the overview and Challenges 1 to 4, including headings, steps and success criteria. A note explains that endpoints, SDK packages and role names still say Search.
+- Added a retirement note (2027-01-17) for **Phi-4-reasoning** in Challenge 1, with notes in Challenges 2 and 3 to use the replacement deployment name. One version names **gpt-5.4-mini** as an example replacement.
+- Rewrote tracing in Challenge 5 around **Build > Agents > Traces**: connect **Application Insights**, assign **Log Analytics Reader**, rerun a Challenge 4 agent, and review traces, spans and the conversation view.
+- Added **Web Search tool** content. One version adds an optional extension to compare health citations with **Web IQ**. The other rewrites the Challenge 4 section for the Web Search tool, marks the Bing resource as optional in Challenge 1, and adds a note that PHI must not be sent in queries.
+- Added optional extensions: **Foundry IQ knowledge base** (preview), a knowledge graph and **Microsoft-Retriever-1** (preview), multi-turn evaluation, the **agent optimizer**, and **Microsoft-Decision-1.1**.
+- Replaced DeepSeek-R1 and Azure AI Inference wording with **DeepSeek-V4-Flash** and the OpenAI client from the project, and replaced threads and runs wording with conversations and responses in one version.
+- Updated the overview and Challenge 1 for the Foundry resource and project, the **Foundry User** role, and **Microsoft Agent Framework** as the successor to Semantic Kernel.
+- Replaced dead Additional Resources links with current Microsoft Learn pages, and fixed typos and success criteria across the challenges.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-30</summary>
   
 ## Release Date: 2026-09-30

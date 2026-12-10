@@ -16,6 +16,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are updated Power BI tile guidance for Microsoft Teams, model settings in prompt builder, and new optional extensions.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated Challenge 4 to reflect that Microsoft lists the **Power BI tile** as unsupported in Microsoft Teams. The Dashboard step now asks learners to check whether the tile renders, with fallbacks: verify with **Play** in the browser, add the report as a Power BI tab in the General channel, or use a **Launch()** button. The success criteria and closing text no longer claim the work stays inside Microsoft Teams.
+- Added a hint in Challenge 4 to leave **AllowNewAPI** at false and use the Workspace, Dashboard and Tile pickers, with an Important note on the Teams limitation.
+- Added a step in Challenge 3 to open **Model** in prompt builder, keep **GPT-4.1 mini** (Basic rate) and confirm Temperature 0, noting that the slider is unavailable for the GPT-5 reasoning model.
+- Added an optional Task 5 in Challenge 3 that returns JSON output with a flag and reason and binds the Policy cards to the fields.
+- Added an optional stretch in Challenge 2: an AI stage, an amount condition and a manual stage in a Copilot Studio agent flow, labelled preview, which needs Copilot Credits.
+- Added a facilitator note in Challenge 1 about the **Power Apps Vibe** retirement (editing ended after November 30, 2026, no access after December 31, 2026).
+- Added **Power BI Desktop for apps** (preview) to Additional Resources in Challenge 4 only, with the install and GitHub Copilot caveat.
+- Aligned the Getting Started title with the overview title and removed a hard-coded tenant domain from the S2S app search step.
+
+## Validations
+
+No changes to the validations in this update.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-10-01</summary>
 
 ## Release Date: 2026-10-01

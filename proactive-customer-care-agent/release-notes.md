@@ -17,6 +17,44 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the standard harness and agent flows in Copilot Studio, updated Teams publishing steps, and new optional preview extensions.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated Challenge 1 to use **Other ways to build** or **Open classic experience** instead of the old top bar switch, and replaced the "preview" note with an explanation that the lab uses the standard harness (topics and agent flows), which stays fully supported.
+- Rewrote the flow challenge to start from **Workflows** > **More create options** > **Build with standard orchestration** > **Agent flows**, with the **Tools** path as an alternative and a step that adds the published flow through **Tools** > **Add a tool** > **Flow**. The overview and challenge now state that CustomerServiceFlow is a standard harness agent flow and not a new Workflow.
+- Updated the Teams challenge to the **Microsoft 365 and Microsoft Teams** tile, clearing **Make agent available in Microsoft Copilot**, **Add channel** and **See agent in Teams**. Added a troubleshooting note on Copilot Credits for flow runs from Teams and the flow run history.
+- Added Step 5 in Challenge 5 with a three-question evaluation test set and an optional multi-turn test.
+- Added an "Optional Extensions (preview)" note in Challenge 6 covering the **Customer Conversation** harness, the **Escalate** tool, triggers for autonomous agents, **Work IQ** listen, **Foundry IQ**, and upgrading to the **Microsoft Copilot harness** (with warnings that knowledge sources are not migrated and credits are used).
+- Replaced resource links with current Copilot Studio flow pages and added a note that the orchestrator can also call the flow as a tool.
+- Fixed Getting Started and the overview (dataset note points to Challenge 1, SharePoint site setup), removed the two Employee files from the knowledge upload list, aligned the sign-in wording with **Temporary Access Pass**, and updated validation block wording from "task" to "Challenge".
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-16</summary>
   
 ## Release Date: 2026-09-16

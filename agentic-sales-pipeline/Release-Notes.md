@@ -17,6 +17,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the standard harness in Copilot Studio, updated tool and authentication labels, the lead selection criteria in the Sales Qualification Agent, and new Dynamics 365 and Agent 365 notes.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Added steps in Challenge 1 to set **Consider leads created in the last** and use **Preview leads** to confirm the 12 Web leads before Start.
+- Updated Challenge 2, Getting Started and the overview to create a standard harness agent through **Other ways to build**, with a note on why and on the classic experience route. Getting Started now checks that the option is visible.
+- Updated tool and authentication labels. Tools are added from the Tools page with **Add a tool**, and **Details > Authentication** is set to Maker-provided.
+- Added a check in Challenge 4 that the agent shows a Topics page, and rewrote the garbled Run after step in Challenge 3.
+- Added a step in the prerequisites to confirm **AI Agents** is on in the Power Platform admin center.
+- Changed the lab title from Sales Research Agent to **Sales Qualification Agent** in the overview, to match every page.
+- Added notes on the **Sharing agents with embedded maker credentials** warning and on the default **GPT-5.5 Chat** model, which can change the lead spread.
+- Added optional and preview notes: Copilot harness triggers, agent accounts and **Work IQ** controls, the Dynamics 365 Sales plugin in Copilot, Agent 365 management insights, **Cost Management** (preview), the Sales Research Agent cross-check, and the **Sales Opportunity Agent** (preview).
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-04</summary>
 
 ## Release Date: 2026-09-04

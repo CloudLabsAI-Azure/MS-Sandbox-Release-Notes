@@ -17,6 +17,46 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are the move from classic Foundry agents to a **Foundry IQ** knowledge base, native **Work IQ** and **Fabric IQ** tools in Copilot Studio, the **gpt-5.4-mini** model, and Microsoft Foundry naming. All three Knowledge-Ready Deal Team versions and the Microsoft IQ sales track were updated.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Rebuilt Challenge 2 around a real **Foundry IQ** knowledge base created in the Foundry portal (**Build** > **Knowledge**) over the service documents. The classic agents script was replaced by `query_knowledge_base.py`, which calls the knowledge base retrieve REST API (2026-10-01). Confidence and latency are now read from the retrieve response.
+- Changed agent creation in Challenge 2 to the **Microsoft Copilot harness**, with a note on the earlier GitHub Copilot harness name and Copilot Credits. Added a Task 4 that connects the knowledge base through the **Foundry IQ** tool (preview) and relabelled the SharePoint panel as native Copilot Studio knowledge.
+- Updated Challenge 3 to add the Fabric data agent through **Build** > **Tools** > **Fabric IQ Data MCP** with User authentication. Added the **Fabric IQ** tool (preview) and an optional ontology stretch (preview), and relabelled the executeQueries function as a pro-code comparison.
+- Rewrote Challenge 4 to start with the native **Work IQ** tool scoped to People, Teams, Outlook mail and Calendar. The custom Graph function is now a labelled comparison, and the guide states that app-only `$search` returns nothing so the function falls back to job-title matching.
+- Updated Challenges 1 to 6 for current tooling: **gpt-5.4-mini** replaces **gpt-5-mini** in Challenge 1 and Getting Started, the Fabric tenant settings and Power BI settings are listed in Challenge 3, Challenge 5 uses the **Evaluate** tab, and Challenge 6 adds the Entra Agent ID lookup, dynamic agent risk (preview) and management insights.
+- Added optional extensions: **Microsoft-Decision-1.1**, **Web IQ**, the **Work IQ** CLI, an indexed SharePoint knowledge source, and knowledge graphs, **Microsoft Retriever 1** and a per-project **Foundry IQ** resource (all preview).
+- Reframed the overview and Getting Started around **Microsoft IQ**, renamed **Azure AI Foundry** to **Microsoft Foundry**, and raised the overall duration to 7 hours to include Challenge 06.
+- Updated the Microsoft IQ sales track: **Agent 365** steps now use the Microsoft 365 admin center (**Agents** > **Overview**), the knowledge steps use the **Foundry IQ** and **Fabric IQ** tools on the **Microsoft Copilot harness**, and **Work IQ** is scoped to People, Outlook mail, Calendar and SharePoint. Replaced broken links.
+- Fixed missing and inconsistent content: added the missing customer-service Task 3 in Challenge 5, corrected step numbering and summaries, and fixed typos and the `classify_topic` whole-word match.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-16</summary>
 
 ## Release Date: 2026-09-16

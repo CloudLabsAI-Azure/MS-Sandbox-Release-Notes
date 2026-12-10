@@ -16,6 +16,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content in all three versions to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. The main themes are **Foundry IQ** naming, model retirement notes, Agent Framework hosting changes, and new optional Foundry features.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Renamed Azure AI Search to **Foundry IQ (Azure AI Search)** across the overview, Getting Started and Challenges 1 and 3, and moved links to the current Foundry paths.
+- Added retirement dates for **gpt-5.4** and **gpt-5.4-mini** and a note to use the newer GA model, and updated the Challenge 1 deployment steps to **Build > Models**.
+- Updated Challenge 4 for the extra entry checkpoint on Agent Framework Python 1.13.0 or later, and Challenge 5 for **DefaultV2** user prompt attack detection with an optional custom guardrail for document attacks.
+- Updated Challenge 6 for hosted agents: the `ResponsesHostServer` import, the `agent-framework-foundry-hosting` requirement, `PYTHONNOUSERSITE`, **Foundry Toolkit for VS Code**, and the **Foundry CLI** deploy path. Added a note on the **Cognitive Services OpenAI User** role for memory writes.
+- Added optional stretches: **Agent Optimizer**, **Insights** and multi-turn evaluation, **Microsoft-Retriever-1** (preview), **CosmosCheckpointStorage** (preview), native workflow hosting (preview), **Toolbox** (preview), **Agent controls** (preview), and the model router **Auto** (preview).
+- Added a **Network** row with egress controls to the layer table, a **Microsoft-Decision-1.1** row in Challenge 2, and **Cosmos DB Shell** tips in Challenges 3 and 4 of the other versions.
+- Added a note that **Microsoft Agent Framework** is the successor to Semantic Kernel, and that the Semantic Kernel versions keep Semantic Kernel. Replaced the f-string query with a parameterized query and removed the Azure CLI install steps in those versions.
+- Replaced classic portal wording with the current **Foundry** portal path, added a README step to Challenge 1 in one version, and cleaned up redundant and dead links.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-09</summary>
 
 ## Release Date: 2026-09-09

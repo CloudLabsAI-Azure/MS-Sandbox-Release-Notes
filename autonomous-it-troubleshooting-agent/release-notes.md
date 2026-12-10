@@ -16,6 +16,45 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 <details>
+  <summary>2026-12-10</summary>
+
+## Release Date: 2026-12-10
+
+### Summary of Changes
+
+Updated the lab content to align with the latest Microsoft product updates from Microsoft Ignite 2026 and the current Microsoft Learn documentation. Both the high-level and the full versions were updated. The main themes are the model change to **GPT-6 Luna**, the rename to **Microsoft Copilot harness**, and scoping **Work IQ** in the agent.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Replaced **GPT-5 Chat** with **GPT-6 Luna** in Getting Started and Challenge 1, with a note that GPT-5 Chat is retired. Replaced the unsupported credit claim with a note that building, testing and evaluating consume **Copilot Credits** with any model.
+- Renamed the GitHub Copilot harness to **Microsoft Copilot harness**. Replaced the **New experience** toggle steps with creating the agent from the Home page, and kept the warning that standard harness agents have no Skills section.
+- Added a new **Work IQ** scoping task in Challenge 1 (Build tab > **Tools** > **Work IQ** > **Sources**), an instruction line to keep Work IQ out of IT answers, a success criterion, and a knowledge check against the activity trace.
+- Updated testing steps to use **Debug mode** and the activity trace in place of the Monitor tab in the full version.
+- Labelled the workflow tool as (preview) and added a note that connector actions run with the invoking user's connections, plus a SharePoint connection prompt hint for Teams.
+- Added optional extensions: the **Evaluate** tab (preview), **Memory** and a Copilot on Windows diagnostics note (preview).
+- Added Next steps bullets for event triggers and agent accounts (preview), and, in the full version, an optional fourth skill with **Generate with AI** and a **Microsoft IQ** note on reusable skills.
+- Aligned names to **IT Support Copilot** and **Autonomous IT Troubleshooting Agent**, and corrected step and challenge cross-references, a field name hint and code fence indentation.
+
+## Validations
+
+Validation scripts were not changed in this update. Some validation checks are flagged for review against the updated content.
+
+### Testing Notes
+
+- **Testing Date**: Pending
+
+### Testing Scope
+
+Content review and update against the official Microsoft documentation. End-to-end lab testing of the updated content is pending.
+
+---
+</details>
+
+<details>
   <summary>2026-09-16</summary>
   
 ## Release Date: 2026-09-16
