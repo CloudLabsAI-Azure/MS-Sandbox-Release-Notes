@@ -17,6 +17,50 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-15</summary>
+  
+## Release Date: 2026-12-15
+
+### Summary of Changes
+
+Performed end-to-end lab testing and validations, with content updates to align the lab with the latest Microsoft Copilot Studio experience.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated the Getting Started guide for the current Power Platform environment setup, with a check that Dataverse is ready before Exercise 1 and steps to create a Trial environment if it is not.
+
+- Updated Exercises 1 to 4 to match the latest Copilot Studio, Power Platform admin center and Microsoft Teams UI, and replaced outdated screenshots.
+
+- Added Exercise 2 Task 3: Reviewing the agent model and Microsoft Entra Agent ID.
+
+- Added Exercise 4 Task 2: Evaluate the agent with automated test sets.
+
+- Added Exercise 4 Task 3: Review usage and cost with Monitor and Copilot Credits.
+
+- Added a note for switching from the new Copilot Studio experience to the classic experience used in this lab.
+
+- Fixed a rendering issue in Exercise 2 that split the Task 3 steps into separate lists.
+
+## Validations
+
+No changes to existing validations. 
+
+### Testing Notes
+
+- **Testing Date**: 2026-12-15
+
+### Testing Scope 
+
+Successfully completed end-to-end lab testing and validation. Thoroughly reviewed and validated all lab instructions, ensuring they are accurate, up to date, and aligned with the latest changes.
+
+---
+</details>
+
+<details>
   <summary>2026-04-02</summary>
   
 ## Release Date: 2026-04-02
